@@ -23,7 +23,7 @@ const Particles = ({ count = 2000 }) => {
     return temp;
   }, [count]);
 
-  useFrame((state) => {
+  useFrame(() => {
     particles.forEach((particle, i) => {
       let { t, factor, speed, xFactor, yFactor, zFactor } = particle;
       t = particle.t += speed / 2;
